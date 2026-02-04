@@ -1,6 +1,7 @@
 import React from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom'; // Navigate import kiya
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Header from './components/Header';
 import HomePage from './components/HomePage';
 import ProjectDetail from './components/ProjectDetail';
@@ -32,6 +33,7 @@ const PortfolioContent: React.FC = () => {
       <Footer />
       <ScrollToTop />
       <Analytics />
+      <SpeedInsights />
       
       {/* Yahan se wo Settings Button Code Delete kar diya hai */}
     </div>
